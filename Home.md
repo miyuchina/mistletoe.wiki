@@ -1,6 +1,6 @@
 <img src='https://cdn.rawgit.com/miyuchina/mistletoe/master/resources/logo.svg' align='right'>
 
-## Welcome to the mistletoe wiki!
+**Welcome to the mistletoe wiki!**
 
 If the readme page does not satisfy your curiosity, this is the place to start! Here is a couple of things that might interest you:
 
