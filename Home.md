@@ -1,4 +1,4 @@
-<img src='https://cdn.rawgit.com/miyuchina/mistletoe/master/resources/logo.svg' align='right'>
+<img src='https://cdn.rawgit.com/miyuchina/mistletoe/master/resources/logo.svg' align='right' width=128 height=128>
 
 **Welcome to the mistletoe wiki!**
 
